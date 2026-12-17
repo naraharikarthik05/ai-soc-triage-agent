@@ -1,0 +1,12 @@
+{
+  "alert_id": "SCAN-20241217-005",
+  "alert_type": "port_scan",
+  "source_ip": "45.33.32.156",
+  "destination_ip": "198.51.100.42",
+  "timestamp": "2024-12-17T22:01:09Z",
+  "ports_scanned": [22, 80, 443, 3389, 8080, 8443, 3306, 5432],
+  "scan_type": "SYN",
+  "packets_sent": 1200,
+  "duration_seconds": 4,
+  "protocol": "TCP"
+}

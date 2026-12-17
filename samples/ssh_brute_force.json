@@ -1,0 +1,13 @@
+{
+  "alert_id": "SSH-20241217-001",
+  "alert_type": "ssh_brute_force",
+  "source_ip": "185.220.101.47",
+  "destination_ip": "10.0.0.1",
+  "username": "root",
+  "timestamp": "2024-12-17T03:14:22Z",
+  "failed_attempts": 487,
+  "protocol": "SSH",
+  "destination_port": 22,
+  "geo": {"country": "DE", "city": "Frankfurt"},
+  "user_agent": null
+}

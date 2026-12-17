@@ -1,0 +1,13 @@
+{
+  "alert_id": "DNS-20241217-002",
+  "alert_type": "dns_suspicious",
+  "source_ip": "192.168.1.105",
+  "domain": "evildns.ru",
+  "timestamp": "2024-12-17T08:42:11Z",
+  "query_type": "TXT",
+  "query_count": 312,
+  "bytes_out": 48200,
+  "ttl": 1,
+  "process": "svchost.exe",
+  "pid": 1234
+}

@@ -1,0 +1,15 @@
+{
+  "alert_id": "PRIV-20241217-003",
+  "alert_type": "privilege_escalation",
+  "source_ip": "192.168.1.105",
+  "username": "jsmith",
+  "timestamp": "2024-12-17T14:05:33Z",
+  "command": "sudo /bin/bash -c 'chmod u+s /bin/bash'",
+  "process": "sudo",
+  "parent_process": "bash",
+  "pid": 9821,
+  "ppid": 9800,
+  "effective_uid": 0,
+  "original_uid": 1001,
+  "hostname": "prod-webserver-01"
+}
