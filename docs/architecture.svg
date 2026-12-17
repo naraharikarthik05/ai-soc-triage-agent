@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540" style="font-family:Segoe UI,system-ui,sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117"/>
+      <stop offset="100%" style="stop-color:#161b22"/>
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#000" flood-opacity="0.5"/>
+    </filter>
+    <marker id="arrow" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#58a6ff" opacity="0.7"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="540" fill="url(#bg)" rx="12"/>
+  <rect x="1" y="1" width="898" height="538" fill="none" stroke="#30363d" stroke-width="1" rx="12"/>
+
+  <!-- Title -->
+  <text x="450" y="38" text-anchor="middle" fill="#58a6ff" font-size="18" font-weight="700" letter-spacing="-0.5">AI SOC Triage Agent — Architecture</text>
+  <text x="450" y="58" text-anchor="middle" fill="#8b949e" font-size="12">Zero-dependency demo mode · Pluggable LLM providers · FastAPI + CLI</text>
+  <line x1="60" y1="68" x2="840" y2="68" stroke="#30363d" stroke-width="1"/>
+
+  <!-- INPUT SOURCES box -->
+  <rect x="30" y="90" width="160" height="200" rx="8" fill="#161b22" stroke="#30363d" filter="url(#shadow)"/>
+  <rect x="30" y="90" width="160" height="30" rx="8" fill="#21262d"/>
+  <rect x="30" y="108" width="160" height="12" rx="0" fill="#21262d"/>
+  <text x="110" y="110" text-anchor="middle" fill="#8b949e" font-size="11" font-weight="600" letter-spacing="0.5">INPUT SOURCES</text>
+  <rect x="45" y="130" width="130" height="30" rx="6" fill="#0d1117" stroke="#30363d"/>
+  <text x="110" y="150" text-anchor="middle" fill="#e6edf3" font-size="12">🌐  Web UI</text>
+  <rect x="45" y="168" width="130" height="30" rx="6" fill="#0d1117" stroke="#30363d"/>
+  <text x="110" y="188" text-anchor="middle" fill="#e6edf3" font-size="12">⌨️  REST API</text>
+  <rect x="45" y="206" width="130" height="30" rx="6" fill="#0d1117" stroke="#30363d"/>
+  <text x="110" y="226" text-anchor="middle" fill="#e6edf3" font-size="12">💻  CLI</text>
+  <rect x="45" y="244" width="130" height="30" rx="6" fill="#0d1117" stroke="#30363d"/>
+  <text x="110" y="264" text-anchor="middle" fill="#e6edf3" font-size="12">📂  JSON Files</text>
+
+  <!-- FASTAPI box -->
+  <rect x="250" y="90" width="160" height="90" rx="8" fill="#161b22" stroke="#58a6ff" stroke-opacity="0.5" filter="url(#shadow)"/>
+  <rect x="250" y="90" width="160" height="30" rx="8" fill="#1f3a5f"/>
+  <rect x="250" y="108" width="160" height="12" rx="0" fill="#1f3a5f"/>
+  <text x="330" y="110" text-anchor="middle" fill="#58a6ff" font-size="11" font-weight="600" letter-spacing="0.5">FASTAPI LAYER</text>
+  <text x="330" y="142" text-anchor="middle" fill="#e6edf3" font-size="12">POST /api/triage</text>
+  <text x="330" y="160" text-anchor="middle" fill="#8b949e" font-size="11">GET  /api/samples</text>
+  <text x="330" y="176" text-anchor="middle" fill="#8b949e" font-size="11">GET  /health · GET /</text>
+
+  <!-- TRIAGE ENGINE box -->
+  <rect x="250" y="210" width="160" height="80" rx="8" fill="#161b22" stroke="#3fb950" stroke-opacity="0.5" filter="url(#shadow)"/>
+  <rect x="250" y="210" width="160" height="28" rx="8" fill="#1a3a1f"/>
+  <rect x="250" y="226" width="160" height="12" rx="0" fill="#1a3a1f"/>
+  <text x="330" y="228" text-anchor="middle" fill="#3fb950" font-size="11" font-weight="600" letter-spacing="0.5">TRIAGE ENGINE</text>
+  <text x="330" y="254" text-anchor="middle" fill="#e6edf3" font-size="12">triage_alert()</text>
+  <text x="330" y="272" text-anchor="middle" fill="#8b949e" font-size="11">Orchestrates all modules</text>
+
+  <!-- ENRICHMENT box -->
+  <rect x="470" y="90" width="150" height="90" rx="8" fill="#161b22" stroke="#e3b341" stroke-opacity="0.5" filter="url(#shadow)"/>
+  <rect x="470" y="90" width="150" height="28" rx="8" fill="#3a2e00"/>
+  <rect x="470" y="106" width="150" height="12" rx="0" fill="#3a2e00"/>
+  <text x="545" y="108" text-anchor="middle" fill="#e3b341" font-size="11" font-weight="600" letter-spacing="0.5">ENRICHMENT</text>
+  <text x="545" y="134" text-anchor="middle" fill="#e6edf3" font-size="12">IP Reputation</text>
+  <text x="545" y="152" text-anchor="middle" fill="#8b949e" font-size="11">Domain + Hash lookup</text>
+  <text x="545" y="168" text-anchor="middle" fill="#8b949e" font-size="11">Mock / VT / AbuseIPDB</text>
+
+  <!-- CLASSIFIER box -->
+  <rect x="470" y="200" width="150" height="90" rx="8" fill="#161b22" stroke="#f85149" stroke-opacity="0.5" filter="url(#shadow)"/>
+  <rect x="470" y="200" width="150" height="28" rx="8" fill="#3a0000"/>
+  <rect x="470" y="216" width="150" height="12" rx="0" fill="#3a0000"/>
+  <text x="545" y="218" text-anchor="middle" fill="#f85149" font-size="11" font-weight="600" letter-spacing="0.5">CLASSIFIER</text>
+  <text x="545" y="244" text-anchor="middle" fill="#e6edf3" font-size="12">Severity Scoring</text>
+  <text x="545" y="262" text-anchor="middle" fill="#8b949e" font-size="11">MITRE ATT&amp;CK Mapping</text>
+  <text x="545" y="278" text-anchor="middle" fill="#8b949e" font-size="11">Remediation Steps</text>
+
+  <!-- LLM SUMMARIZER box -->
+  <rect x="470" y="310" width="150" height="90" rx="8" fill="#161b22" stroke="#bc8cff" stroke-opacity="0.5" filter="url(#shadow)"/>
+  <rect x="470" y="310" width="150" height="28" rx="8" fill="#2d1a4a"/>
+  <rect x="470" y="326" width="150" height="12" rx="0" fill="#2d1a4a"/>
+  <text x="545" y="328" text-anchor="middle" fill="#bc8cff" font-size="11" font-weight="600" letter-spacing="0.5">LLM SUMMARIZER</text>
+  <text x="545" y="354" text-anchor="middle" fill="#e6edf3" font-size="12">Claude / GPT-4o / Mock</text>
+  <text x="545" y="372" text-anchor="middle" fill="#8b949e" font-size="11">Plain-English Summary</text>
+  <text x="545" y="388" text-anchor="middle" fill="#8b949e" font-size="11">Auto fallback chain</text>
+
+  <!-- OUTPUT box -->
+  <rect x="690" y="140" width="175" height="200" rx="8" fill="#161b22" stroke="#30363d" filter="url(#shadow)"/>
+  <rect x="690" y="140" width="175" height="28" rx="8" fill="#21262d"/>
+  <rect x="690" y="156" width="175" height="12" rx="0" fill="#21262d"/>
+  <text x="777" y="158" text-anchor="middle" fill="#8b949e" font-size="11" font-weight="600" letter-spacing="0.5">TRIAGE REPORT</text>
+  <text x="777" y="186" text-anchor="middle" fill="#f85149" font-size="12">■ Severity (Critical–Low)</text>
+  <text x="777" y="206" text-anchor="middle" fill="#e6edf3" font-size="12">■ Plain-English Summary</text>
+  <text x="777" y="226" text-anchor="middle" fill="#e6edf3" font-size="12">■ Enriched Indicators</text>
+  <text x="777" y="246" text-anchor="middle" fill="#e6edf3" font-size="12">■ MITRE Tactics</text>
+  <text x="777" y="266" text-anchor="middle" fill="#e6edf3" font-size="12">■ Remediation Steps</text>
+  <text x="777" y="286" text-anchor="middle" fill="#e6edf3" font-size="12">■ Confidence Score</text>
+  <text x="777" y="306" text-anchor="middle" fill="#8b949e" font-size="12">JSON  ·  Web  ·  CLI</text>
+  <text x="777" y="328" text-anchor="middle" fill="#8b949e" font-size="11">Ticket ID auto-generated</text>
+
+  <!-- Sample alerts box -->
+  <rect x="30" y="340" width="160" height="90" rx="8" fill="#161b22" stroke="#30363d" filter="url(#shadow)"/>
+  <rect x="30" y="340" width="160" height="28" rx="8" fill="#21262d"/>
+  <rect x="30" y="356" width="160" height="12" rx="0" fill="#21262d"/>
+  <text x="110" y="358" text-anchor="middle" fill="#8b949e" font-size="11" font-weight="600" letter-spacing="0.5">SAMPLE ALERTS</text>
+  <text x="110" y="384" text-anchor="middle" fill="#8b949e" font-size="11">ssh_brute_force.json</text>
+  <text x="110" y="400" text-anchor="middle" fill="#8b949e" font-size="11">privilege_escalation.json</text>
+  <text x="110" y="416" text-anchor="middle" fill="#8b949e" font-size="11">malware_hash.json  +2</text>
+
+  <!-- Arrows: input → fastapi -->
+  <line x1="190" y1="170" x2="248" y2="145" stroke="#58a6ff" stroke-width="1.5" stroke-opacity="0.6" marker-end="url(#arrow)"/>
+  <!-- fastapi → triage -->
+  <line x1="330" y1="180" x2="330" y2="208" stroke="#58a6ff" stroke-width="1.5" stroke-opacity="0.6" marker-end="url(#arrow)"/>
+  <!-- triage → enrichment -->
+  <line x1="410" y1="240" x2="468" y2="140" stroke="#e3b341" stroke-width="1.5" stroke-opacity="0.6" marker-end="url(#arrow)"/>
+  <!-- triage → classifier -->
+  <line x1="410" y1="250" x2="468" y2="245" stroke="#f85149" stroke-width="1.5" stroke-opacity="0.6" marker-end="url(#arrow)"/>
+  <!-- triage → llm -->
+  <line x1="410" y1="260" x2="468" y2="345" stroke="#bc8cff" stroke-width="1.5" stroke-opacity="0.6" marker-end="url(#arrow)"/>
+  <!-- enrichment → output -->
+  <line x1="620" y1="135" x2="688" y2="200" stroke="#30363d" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
+  <!-- classifier → output -->
+  <line x1="620" y1="245" x2="688" y2="245" stroke="#30363d" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
+  <!-- llm → output -->
+  <line x1="620" y1="355" x2="688" y2="295" stroke="#30363d" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
+
+  <!-- Footer -->
+  <line x1="60" y1="460" x2="840" y2="460" stroke="#30363d" stroke-width="1"/>
+  <text x="450" y="480" text-anchor="middle" fill="#8b949e" font-size="11">Python 3.12 · FastAPI · Pydantic v2 · Pluggable LLM (Anthropic / OpenAI) · MIT License</text>
+  <text x="450" y="498" text-anchor="middle" fill="#30363d" font-size="10">github.com/naraharikarthik05/ai-soc-triage-agent</text>
+</svg>
